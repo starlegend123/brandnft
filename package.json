@@ -1,0 +1,9 @@
+{
+  "name": "brandnft",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@telegram-apps/sdk": "^3.11.5",
+    "ethers": "^6.15.0"
+  }
+}
